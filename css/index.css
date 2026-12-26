@@ -39,6 +39,8 @@ body {
   color: #fff;
   text-decoration: none;
   position: relative;
+  font-weight: bold;
+  
 }
 
 .nav-links a::after {
@@ -56,23 +58,51 @@ body {
   width: 100%;
 }
 
-.main-content {
-  padding: 100px 6%;
-  min-height: 80vh;
-  background: linear-gradient(135deg, #e6f4f2, #fff);
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5rem;
+  max-width: 1320px;        
+  margin: 4rem auto;
+  padding: 4.5rem 5.5rem;   
+  background-color: seashell;
+  border-radius: 24px;
 }
 
-.main-content h1 {
-  font-size: 3rem;
-  color: #12302f;
+.hero-text {
+  flex: 1.2;
 }
 
-.main-content p {
-  font-size: 1.2rem;
-  color: #555;
-  margin-top: 10px;
+.hero-text h1 {
+  font-size: 3.4rem;       
+  line-height: 1.15;
+  margin-bottom: 1.4rem;
+}
+.hero-text h1 span {
+  color: #2f7d73; 
 }
 
-section {
-  min-height: 100vh;
+
+.hero-text p {
+  font-size: 1.22rem;       
+  line-height: 1.8;
+  max-width: 620px;
+}
+
+.hero-image img {
+  width: 390px;            
+  height: 440px;           
+  object-fit: cover;
+  object-position: 50% 60%;
+  border-radius: 22px;
+  border: 6px solid #ffffff;
+  box-shadow:
+    14px 14px 0px #2f7d73,
+    0 18px 36px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.04);
 }
