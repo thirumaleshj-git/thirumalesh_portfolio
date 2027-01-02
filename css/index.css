@@ -377,13 +377,23 @@ body {
   max-width: 1320px;
   margin: 4rem auto;
   padding: 0 2.5rem;
+  scroll-margin-top: 100px;
 }
 
 .skills-title {
   text-align: center;
   font-size: 2.2rem;
   color: #2f7d73;
-  margin-bottom: 2rem;
+  margin-bottom: 0.7rem;
+}
+
+.skills-intro {
+  max-width: 680px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: #4b5563;
 }
 
 .skills-subtitle {
@@ -393,37 +403,47 @@ body {
 }
 
 .tools-heading {
-  margin-top: 2.5rem; 
+  margin-top: 2.5rem;
 }
 
 .skills-grid {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.2rem;
 }
 
 .skill-card {
-  width: 140px;      
-  height: 125px;      
   background-color: #ffffff;
   border: 1.5px solid #e5e7eb;
   border-radius: 14px;
+  padding: 1.2rem 1.4rem;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 0.65rem;
+  gap: 1.1rem;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .skill-card i {
-  font-size: 2.5rem;  
+  font-size: 2.5rem;
+  flex-shrink: 0;
 }
 
-.skill-card span {
-  font-size: 0.92rem; 
-  font-weight: 600;
+.skill-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.skill-info span {
+  font-size: 1.05rem;
+  font-weight: 700;
   color: #182226;
+}
+
+.skill-info p {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #4b5563;
 }
 
 .skill-card:hover {
@@ -431,6 +451,20 @@ body {
   border-color: #2f7d73;
   box-shadow: 0 10px 20px rgba(47, 125, 115, 0.12);
 }
+
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 .projects-section {
   max-width: 1320px;
   margin: 5rem auto;
@@ -604,7 +638,25 @@ body {
   margin: 5rem auto;
   padding: 0 2.5rem;
   scroll-margin-top: 100px;
+
 }
+.life-section .projects-title {
+  margin-bottom: 0.7rem;
+}
+
+.life-intro {
+  max-width: 700px;
+  margin: 0 auto 0.5rem;
+  text-align: center;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+.life-intro strong {
+  color: orange;
+}
+
 
 .life-slider-viewport {
   width: 100%;
@@ -860,3 +912,223 @@ html {
 #contact {
   scroll-margin-top: 100px;
 }
+
+
+
+
+.contact-footer {
+  background-color: #2f7d73;
+  color: #ffffff;
+  margin-top: 5rem;
+  scroll-margin-top: 85px;
+}
+
+.contact-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 4.5rem 2.5rem 2rem;
+}
+
+.contact-top {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 4.5rem;
+  align-items: start;
+  padding-bottom: 3.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: orange;
+  margin-bottom: 0.9rem;
+}
+
+.contact-left h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  color: #ffffff;
+  margin-bottom: 1.1rem;
+}
+
+.contact-left p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #dce9ec;
+  max-width: 420px;
+  margin-bottom: 2rem;
+}
+
+.contact-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #ffffff;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+}
+
+.contact-location i {
+  color: orange;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  text-decoration: none;
+  color: #ffffff;
+  transition: padding-left 0.25s ease, border-color 0.25s ease;
+}
+
+.contact-row:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-row-left {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  min-width: 0;
+}
+
+.contact-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.contact-row-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.contact-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #dce9ec;
+}
+
+.contact-value {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: #ffffff;
+  word-break: break-word;
+}
+
+.contact-arrow {
+  font-size: 1.05rem;
+  color: #dce9ec;
+  transform: rotate(-45deg);
+  flex-shrink: 0;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.contact-row:hover {
+  padding-left: 1rem;
+  border-color: #ffffff;
+}
+
+.contact-row:hover .contact-icon {
+  background-color: orange;
+  color: #182226;
+}
+
+.contact-row:hover .contact-arrow {
+  color: orange;
+  transform: translate(4px, -4px) rotate(-45deg);
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.6rem;
+}
+
+.footer-bottom p {
+  font-size: 0.92rem;
+  color: #dce9ec;
+}
+
+.footer-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.footer-top:hover {
+  color: orange;
+}
+
+
+
+.contact-section-wrap {
+  margin-top: 5rem;
+  scroll-margin-top: 100px;
+}
+
+
+.contact-footer {
+  background-color: #2f7d73;
+  color: #ffffff;
+  margin-top: 0;
+}
+
+
+
+@media (max-width: 850px) {
+  .contact-container {
+    padding: 3.5rem 1.6rem 1.8rem;
+  }
+
+  .contact-top {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .contact-left h2 {
+    font-size: 2rem;
+  }
+
+  .footer-bottom {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+
